@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esraa Shawky | Hardware & PCB Design Engineer</title>
+    <meta name="description" content="Portfolio of Esraa Shawky, specialized in High-Speed PCB Design, Signal Integrity, and Power Integrity.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">ES<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact" class="btn-outline">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h2 class="greeting">Hello, I'm</h2>
+            <h1 class="name">Esraa Shawky</h1>
+            <h3 class="title">Hardware & PCB Design Engineer</h3>
+            <p class="subtitle">Specialized in High-Speed Design, Signal Integrity, and Power Integrity ensuring flawless performance from schematic to manufacturing.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">View My Work</a>
+                <a href="assets/Esraa_Shawky_CV.pdf" class="btn-secondary" target="_blank" download>Download CV</a>
+                <a href="#contact" class="btn-secondary">Contact</a>
+            </div>
+        </div>
+        <div class="hero-image-container fade-in">
+            <!-- Replace assets/profile.png with your actual photo -->
+            <img src="assets/profile.jpg" alt="Esraa Shawky" class="profile-pic" onerror="this.src='https://ui-avatars.com/api/?name=Esraa+Shawky&size=400&background=00ffcc&color=0a0a0e'">
+        </div>
+        <div class="hero-graphics">
+            <!-- Decorative PCB lines -->
+            <div class="pcb-trace trace-1"></div>
+            <div class="pcb-trace trace-2"></div>
+            <div class="pcb-trace trace-3"></div>
+            <div class="glow-orb"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I am a passionate Electronics and Hardware Engineer with a deep understanding of complex circuit design, PCB layout, and simulation methodologies.</p>
+                    <p>I don't just connect pins; I engineer reliable hardware. By leveraging advanced simulation tools like HyperLynx, Cadence Sigrity, and Ansys, I optimize return paths, mitigate crosstalk, and eliminate SI/PI issues long before the first prototype is manufactured.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>High-Speed</h3>
+                        <p>DDR, USB, RMII</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Simulation</h3>
+                        <p>SI / PI / Thermal</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Verification</h3>
+                        <p>Pre & Post Layout</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section-padding" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="assets/USB_Eye_Density.png" alt="4G LTE Router Simulation">
+                        <div class="overlay">
+                            <span class="tag">High-Speed</span>
+                            <span class="tag">SI / PI</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>4G LTE Router Board Validation</h3>
+                        <p>Conducted full pre-layout and post-layout validation. Extracted 3D Full-Wave S-parameters, built Digital Twins for USB/RMII channels, and optimized DC IR Drop across all power rails.</p>
+                        <div class="tools-used">
+                            <span>Cadence Sigrity</span>
+                            <span>HyperLynx</span>
+                            <span>Ansys SIwave</span>
+                            <span>CST Studio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="assets/dc_ir_drop_map.png" alt="Power Distribution Network Analysis">
+                        <div class="overlay">
+                            <span class="tag">Power Integrity</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Power Distribution Network (PDN) Optimization</h3>
+                        <p>Resolved high-current density bottlenecks and voltage droop anomalies using comprehensive IR Drop analysis and decoupling capacitor optimization strategies.</p>
+                        <div class="tools-used">
+                            <span>PowerDC</span>
+                            <span>KiCad</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card fade-in">
+                    <div class="project-image" style="background: #1e1e24; display: flex; align-items: center; justify-content: center; min-height: 200px;">
+                        <!-- Placeholder for TP4056 image if she wants to add it later -->
+                        <span style="color: #00ffcc; font-family: 'Space Grotesk', sans-serif;">TP4056 Project Image</span>
+                        <div class="overlay">
+                            <span class="tag">Power Management</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>1A Li-Ion Battery Charger (TP4056)</h3>
+                        <p>Designed a compact, thermally-efficient Lithium-Ion charging circuit with robust over-charge, over-discharge, and short-circuit protection.</p>
+                        <div class="tools-used">
+                            <span>Altium Designer</span>
+                            <span>Thermal Analysis</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section class="skills section-padding" id="skills">
+        <div class="container">
+            <h2 class="section-title">My <span>Arsenal</span></h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>PCB Design Software</h3>
+                    <ul class="skill-list">
+                        <li>Cadence Allegro / OrCAD</li>
+                        <li>Altium Designer</li>
+                        <li>KiCad</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Simulation & Analysis</h3>
+                    <ul class="skill-list">
+                        <li>Siemens HyperLynx (LineSim/BoardSim)</li>
+                        <li>Cadence Sigrity (PowerSI/PowerDC)</li>
+                        <li>Ansys SIwave / CST Studio Suite</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Hardware Competencies</h3>
+                    <ul class="skill-list">
+                        <li>Signal Integrity (Eye Diagrams, TDR, Crosstalk)</li>
+                        <li>Power Integrity (IR Drop, PDN Impedance)</li>
+                        <li>High-Speed Routing (DDR, USB, PCIe)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Testing & Manufacturing</h3>
+                    <ul class="skill-list">
+                        <li>Oscilloscope, Logic Analyzer, Function Gen.</li>
+                        <li>Hot Air, Pick & Place, Wave Soldering</li>
+                        <li>Hardware Bring-up & Bench Testing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="contact-card">
+                <h2>Let's build something reliable.</h2>
+                <p>I'm always open to discussing hardware engineering opportunities, complex PCB designs, and collaborative projects.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn" target="_blank">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        LinkedIn
+                    </a>
+                    <a href="#" class="social-btn" target="_blank">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub
+                    </a>
+                    <a href="mailto:contact@example.com" class="social-btn">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        Email Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Esraa Shawky. Engineered with precision.</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
